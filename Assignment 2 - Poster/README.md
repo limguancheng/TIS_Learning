@@ -33,4 +33,4 @@
 
 ---
 *My link to thoughts about this talk:*
-https://github.com/limguancheng/TIS_Learning/tree/main/From%20Developer%20to%20CEO%3A%20The%20Perfect%20Blend%20of%20Technology%20and%20Business
+[https://github.com/limguancheng/TIS_Learning/tree/main/From%20Developer%20to%20CEO%3A%20The%20Perfect%20Blend%20of%20Technology%20and%20Business](https://github.com/limguancheng/TIS_Learning/tree/main/From%20Developer%20to%20CEO%20-%20The%20Perfect%20Blend%20of%20Technology%20and%20Business)
